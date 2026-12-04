@@ -2,18 +2,18 @@
 packageLib = "1.15.8"
 packageDependency = "1.8.1"
 
-jackson = "2.22.1"
+jackson = "2.23.0"
 minio = "8.5.17"
-freemarker = "2.3.34"
-commonmark = "0.27.0"
-jsoup = "1.21.2"
+freemarker = "2.3.35"
+commonmark = "0.33.0"
+jsoup = "1.24.1"
 
 
 # testing
-junit = "5.14.1"
+junit = "5.14.5"
 
 # plugins
-javaModuleInfo = "1.14"
+javaModuleInfo = "1.14.2"
 jlink = "3.2.1"
 
 [plugins]
